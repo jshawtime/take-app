@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAKE. — Support</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+            background: #0B0F1C;
+            color: rgba(255,255,255,0.85);
+            min-height: 100vh;
+            padding: 60px 20px;
+            line-height: 1.7;
+        }
+        .container { max-width: 640px; margin: 0 auto; }
+        h1 { font-size: 36px; font-weight: 900; color: #fff; margin-bottom: 8px; }
+        h1 span { color: #FF8A1F; }
+        .subtitle { color: rgba(255,255,255,0.5); margin-bottom: 40px; font-size: 14px; }
+        h2 { color: #00F5FF; font-size: 16px; margin: 30px 0 10px; font-weight: 700; }
+        p { margin-bottom: 16px; font-size: 15px; color: rgba(255,255,255,0.7); }
+        a { color: #00F5FF; }
+        ul { margin: 10px 0 20px 20px; color: rgba(255,255,255,0.7); font-size: 15px; }
+        li { margin-bottom: 8px; }
+        code { background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+        .back { margin-top: 40px; }
+        .back a {
+            color: #00F5FF;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .contact-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 32px;
+            background: rgba(0,245,255,0.1);
+            border: 1px solid rgba(0,245,255,0.4);
+            border-radius: 999px;
+            color: #00F5FF;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+        }
+        .contact-btn:hover { background: rgba(0,245,255,0.2); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>TAKE<span>.</span> Support</h1>
+        <p class="subtitle">Get help with TAKE. for macOS</p>
+
+        <h2>System Requirements</h2>
+        <p>TAKE. requires macOS 13 (Ventura) or later. Microphone capture in recordings requires macOS 15 (Sequoia) or later.</p>
+
+        <h2>Permissions</h2>
+        <p>TAKE. needs the following macOS permissions to function:</p>
+        <ul>
+            <li><strong>Screen Recording</strong> — required to capture your screen</li>
+            <li><strong>Camera</strong> — optional, for the camera overlay feature</li>
+            <li><strong>Microphone</strong> — optional, for voice recording</li>
+        </ul>
+        <p>You can grant these in <strong>System Settings &gt; Privacy &amp; Security</strong>.</p>
+
+        <h2>Troubleshooting</h2>
+        <p>If permissions seem stuck or the app doesn't respond to a permission change, try these terminal commands to reset permissions, then relaunch TAKE.:</p>
+        <ul>
+            <li><code>tccutil reset ScreenCapture dev.take.app</code></li>
+            <li><code>tccutil reset Camera dev.take.app</code></li>
+            <li><code>tccutil reset Microphone dev.take.app</code></li>
+        </ul>
+
+        <h2>FAQ</h2>
+        <p><strong>What format does TAKE. export?</strong><br>MP4 with H.264 video and AAC audio — ready for YouTube, social media, or any player.</p>
+        <p><strong>Can I use my iPhone as a camera?</strong><br>Yes. With Continuity Camera on macOS 14+, your iPhone appears in the camera source menu automatically.</p>
+        <p><strong>Does TAKE. record system audio?</strong><br>Yes. Toggle SYSTEM on to capture all desktop audio including music, app sounds, and browser audio.</p>
+
+        <h2>Contact</h2>
+        <p>Need help? Have feedback? We'd love to hear from you.</p>
+        <a class="contact-btn" href="mailto:shvwshvnk@icloud.com">Email Support</a>
+
+        <div class="back"><a href="index.html">&larr; Back to TAKE.</a></div>
+    </div>
+</body>
+</html>
